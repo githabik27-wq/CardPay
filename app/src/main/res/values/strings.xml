@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Русский — язык по умолчанию. Английский вариант: res/values-en/strings.xml -->
+<resources>
+    <string name="app_name">CardPay</string>
+
+    <!-- Онбординг -->
+    <string name="onboarding_title_1">Быстрые и безопасные платежи</string>
+    <string name="onboarding_subtitle_1">Добавляйте карты и оплачивайте покупки в одно касание.</string>
+    <string name="onboarding_title_2">Выбирайте свою карту</string>
+    <string name="onboarding_subtitle_2">Используйте удобную систему выбора карты перед оплатой.</string>
+    <string name="onboarding_title_3">Защита ваших данных</string>
+    <string name="onboarding_subtitle_3">Мы используем современные технологии шифрования.</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_start">Начать</string>
+    <string name="onboarding_skip">Пропустить</string>
+
+    <!-- Список карт -->
+    <string name="cards_title">Выберите карту</string>
+    <string name="cards_add">Добавить карту</string>
+    <string name="cards_pay">Оплатить</string>
+    <string name="cards_empty_title">Карт пока нет</string>
+    <string name="cards_empty_subtitle">Добавьте первую карту, чтобы оплачивать покупки в одно касание.</string>
+    <string name="cards_blocked">Заблокирована</string>
+    <string name="cards_default">Основная</string>
+    <string name="cards_loading">Загружаем карты…</string>
+
+    <!-- Добавление карты -->
+    <string name="add_card_title">Добавление карты</string>
+    <string name="add_card_number">Номер карты</string>
+    <string name="add_card_expiry">Срок действия</string>
+    <string name="add_card_expiry_hint">ММ/ГГ</string>
+    <string name="add_card_cvv">CVV/CVC</string>
+    <string name="add_card_holder">Имя на карте</string>
+    <string name="add_card_submit">Добавить карту</string>
+    <string name="add_card_scan">Сканировать камерой</string>
+    <string name="add_card_verifying">Проверяем карту…</string>
+    <string name="add_card_verifying_subtitle">Это займёт несколько секунд</string>
+    <string name="add_card_success_title">Карта добавлена</string>
+    <string name="add_card_success_subtitle">Теперь вы можете оплачивать покупки этой картой.</string>
+    <string name="add_card_done">Готово</string>
+    <string name="add_card_cvv_hint">CVV не сохраняется и нужен только для проверки</string>
+    <string name="add_card_failed">Не удалось добавить карту</string>
+
+    <!-- Ошибки валидации -->
+    <string name="error_number_empty">Введите номер карты</string>
+    <string name="error_number_length">Неверный номер карты</string>
+    <string name="error_number_luhn">Неверный номер карты</string>
+    <string name="error_brand_unsupported">Эта карта не поддерживается</string>
+    <string name="error_expiry_empty">Укажите срок действия</string>
+    <string name="error_expiry_invalid">Неверный срок действия</string>
+    <string name="error_expiry_expired">Срок действия карты истёк</string>
+    <string name="error_cvv_empty">Введите CVV</string>
+    <string name="error_cvv_length">Неверный CVV</string>
+    <string name="error_holder_empty">Введите имя владельца</string>
+    <string name="error_holder_invalid">Имя может содержать только латинские буквы</string>
+
+    <!-- Сканер -->
+    <string name="scanner_title">Сканирование карты</string>
+    <string name="scanner_hint">Наведите камеру на номер карты</string>
+    <string name="scanner_permission_title">Нужен доступ к камере</string>
+    <string name="scanner_permission_subtitle">Разрешите доступ, чтобы сканировать номер карты</string>
+    <string name="scanner_permission_grant">Разрешить</string>
+    <string name="scanner_permission_settings">Открыть настройки</string>
+    <string name="scanner_enter_manually">Ввести вручную</string>
+    <string name="scanner_camera_error">Не удалось запустить камеру</string>
+
+    <!-- Оплата -->
+    <string name="payment_title">Оплата</string>
+    <string name="payment_in_store">Оплата в магазине</string>
+    <string name="payment_amount">Сумма</string>
+    <string name="payment_submit">Оплатить</string>
+    <string name="payment_change_amount">Изменить сумму</string>
+    <string name="payment_processing">Оплата…</string>
+    <string name="payment_processing_subtitle">Не закрывайте приложение</string>
+    <string name="payment_success_title">Оплата успешна!</string>
+    <string name="payment_success_subtitle">Оплачено с карты</string>
+    <string name="payment_done">Готово</string>
+    <string name="payment_view_receipt">Посмотреть чек</string>
+    <string name="payment_error_title">Не удалось оплатить</string>
+    <string name="payment_retry">Повторить</string>
+    <string name="payment_error_declined">Операция отклонена банком</string>
+    <string name="payment_error_limit">Превышен лимит по карте</string>
+    <string name="payment_error_blocked">Карта заблокирована</string>
+    <string name="payment_error_network">Нет связи с сервером</string>
+    <string name="payment_error_invalid_amount">Введите корректную сумму</string>
+    <string name="payment_error_card_not_found">Карта не найдена</string>
+    <string name="payment_error_unsupported_card">Эта карта не поддерживается</string>
+    <string name="payment_error_unknown">Что-то пошло не так</string>
+    <string name="payment_biometric_title">Подтвердите оплату</string>
+    <string name="payment_biometric_subtitle">%1$s</string>
+    <string name="payment_select_card">Выбрать другую карту</string>
+    <string name="payment_amount_placeholder">0</string>
+
+    <!-- История -->
+    <string name="history_title">История</string>
+    <string name="history_empty_title">Операций пока нет</string>
+    <string name="history_empty_subtitle">Здесь появятся все ваши платежи и переводы.</string>
+    <string name="history_today">Сегодня</string>
+    <string name="history_yesterday">Вчера</string>
+
+    <!-- Детали операции -->
+    <string name="transaction_title">Детали операции</string>
+    <string name="transaction_status">Статус</string>
+    <string name="transaction_status_success">Успешно</string>
+    <string name="transaction_status_pending">В обработке</string>
+    <string name="transaction_status_failed">Отклонено</string>
+    <string name="transaction_status_refunded">Возврат</string>
+    <string name="transaction_card">Карта</string>
+    <string name="transaction_date">Дата</string>
+    <string name="transaction_merchant">Получатель</string>
+    <string name="transaction_id">ID операции</string>
+    <string name="transaction_auth_code">Код авторизации</string>
+    <string name="transaction_description">Описание</string>
+    <string name="transaction_download_receipt">Скачать чек</string>
+    <string name="transaction_receipt_ready">Чек сформирован</string>
+    <string name="transaction_receipt_failed">Не удалось сформировать чек</string>
+    <string name="transaction_share_receipt">Поделиться чеком</string>
+    <string name="transaction_not_found">Операция не найдена</string>
+
+    <!-- Категории -->
+    <string name="category_shopping">Покупки</string>
+    <string name="category_transport">Транспорт</string>
+    <string name="category_food">Еда и кафе</string>
+    <string name="category_transfer">Переводы</string>
+    <string name="category_subscription">Подписки</string>
+    <string name="category_other">Прочее</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_security">Безопасность</string>
+    <string name="settings_biometric">Вход по биометрии</string>
+    <string name="settings_biometric_subtitle">Защитите приложение отпечатком или Face ID</string>
+    <string name="settings_biometric_unavailable">Биометрия недоступна на этом устройстве</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_notifications_subtitle">Сообщать об операциях по картам</string>
+    <string name="settings_cards">Карты</string>
+    <string name="settings_cards_subtitle">Управление картами</string>
+    <string name="settings_help">Помощь</string>
+    <string name="settings_help_subtitle">Частые вопросы и поддержка</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_about_subtitle">Версия %1$s</string>
+    <string name="settings_logout">Выйти</string>
+    <string name="settings_logout_confirm_title">Выйти из приложения?</string>
+    <string name="settings_logout_confirm_message">Вы вернётесь к экрану приветствия. Данные карт останутся на устройстве.</string>
+    <string name="settings_help_message">Если у вас возникли вопросы по операциям или картам, обратитесь в поддержку вашего банка. Демо-версия приложения не выполняет реальных платежей.</string>
+    <string name="settings_about_message">CardPay — демонстрационное приложение для оплаты картами и управления ими. Данные карт шифруются и хранятся только на устройстве.</string>
+
+    <!-- Детали карты -->
+    <string name="card_details_title">Карта</string>
+    <string name="card_details_block_title">Временно заблокировать карту</string>
+    <string name="card_details_block_description">Карта будет приостановлена для новых операций. Вы сможете разблокировать её в любой момент.</string>
+    <string name="card_details_block_button">Заблокировать</string>
+    <string name="card_details_unblock_button">Разблокировать</string>
+    <string name="card_details_delete">Удалить карту</string>
+    <string name="card_details_delete_confirm_title">Удалить карту?</string>
+    <string name="card_details_delete_confirm_message">Карта будет удалена с устройства. История операций сохранится.</string>
+    <string name="card_details_make_default">Сделать основной</string>
+    <string name="card_details_default">Основная карта</string>
+    <string name="card_details_blocked_banner">Карта заблокирована</string>
+    <string name="card_details_not_found">Карта не найдена</string>
+
+    <string name="nav_cards">Карты</string>
+
+    <!-- Общее -->
+    <string name="common_cancel">Отмена</string>
+    <string name="common_ok">ОК</string>
+    <string name="common_back">Назад</string>
+    <string name="common_close">Закрыть</string>
+    <string name="common_retry">Повторить</string>
+    <string name="common_error">Ошибка</string>
+    <string name="common_loading">Загрузка…</string>
+    <string name="common_more">Ещё</string>
+
+    <!-- Биометрия -->
+    <string name="biometric_lock_title">Разблокируйте CardPay</string>
+    <string name="biometric_lock_subtitle">Используйте биометрию или PIN-код устройства</string>
+    <string name="biometric_unlock">Разблокировать</string>
+
+    <!-- Уведомления -->
+    <string name="notification_channel_transactions">Операции по картам</string>
+    <string name="notification_payment_success">Оплата прошла успешно</string>
+    <string name="notification_payment_text">%1$s — %2$s</string>
+
+    <!-- Виджет -->
+    <string name="widget_quick_pay">Быстрая оплата</string>
+    <string name="widget_description">Виджет быстрой оплаты картой</string>
+    <string name="widget_no_card">Добавьте карту</string>
+
+    <!-- Платёжные системы -->
+    <string name="brand_visa">Visa</string>
+    <string name="brand_mastercard">Mastercard</string>
+    <string name="brand_mir">Мир</string>
+    <string name="brand_unionpay">UnionPay</string>
+    <string name="brand_maestro">Maestro</string>
+    <string name="brand_amex">American Express</string>
+    <string name="brand_jcb">JCB</string>
+    <string name="brand_unknown">Карта</string>
+
+    <!-- Чек (PDF) -->
+    <string name="receipt_title">Чек об оплате</string>
+    <string name="receipt_merchant">Получатель</string>
+    <string name="receipt_amount">Сумма</string>
+    <string name="receipt_status">Статус</string>
+    <string name="receipt_date">Дата и время</string>
+    <string name="receipt_card">Карта</string>
+    <string name="receipt_id">Номер операции</string>
+    <string name="receipt_auth_code">Код авторизации</string>
+    <string name="receipt_footer">Сформировано в приложении CardPay</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- PDF-чеки сохраняются в cache/receipts и раздаются через FileProvider -->
+    <cache-path
+        name="receipts"
+        path="receipts/" />
+</paths>

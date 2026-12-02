@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CardPay</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Fast and secure payments</string>
+    <string name="onboarding_subtitle_1">Add your cards and pay for purchases with a single tap.</string>
+    <string name="onboarding_title_2">Choose your card</string>
+    <string name="onboarding_subtitle_2">Pick the right card before every payment.</string>
+    <string name="onboarding_title_3">Your data is protected</string>
+    <string name="onboarding_subtitle_3">We use modern encryption technologies.</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Get started</string>
+    <string name="onboarding_skip">Skip</string>
+
+    <!-- Card list -->
+    <string name="cards_title">Choose a card</string>
+    <string name="cards_add">Add card</string>
+    <string name="cards_pay">Pay</string>
+    <string name="cards_empty_title">No cards yet</string>
+    <string name="cards_empty_subtitle">Add your first card to pay for purchases with a single tap.</string>
+    <string name="cards_blocked">Blocked</string>
+    <string name="cards_default">Default</string>
+    <string name="cards_loading">Loading cards…</string>
+
+    <!-- Add card -->
+    <string name="add_card_title">Add card</string>
+    <string name="add_card_number">Card number</string>
+    <string name="add_card_expiry">Expiry date</string>
+    <string name="add_card_expiry_hint">MM/YY</string>
+    <string name="add_card_cvv">CVV/CVC</string>
+    <string name="add_card_holder">Name on card</string>
+    <string name="add_card_submit">Add card</string>
+    <string name="add_card_scan">Scan with camera</string>
+    <string name="add_card_verifying">Verifying card…</string>
+    <string name="add_card_verifying_subtitle">This will take a few seconds</string>
+    <string name="add_card_success_title">Card added</string>
+    <string name="add_card_success_subtitle">You can now pay with this card.</string>
+    <string name="add_card_done">Done</string>
+    <string name="add_card_cvv_hint">CVV is never stored and is used for verification only</string>
+    <string name="add_card_failed">Could not add the card</string>
+
+    <!-- Validation errors -->
+    <string name="error_number_empty">Enter the card number</string>
+    <string name="error_number_length">Invalid card number</string>
+    <string name="error_number_luhn">Invalid card number</string>
+    <string name="error_brand_unsupported">This card is not supported</string>
+    <string name="error_expiry_empty">Enter the expiry date</string>
+    <string name="error_expiry_invalid">Invalid expiry date</string>
+    <string name="error_expiry_expired">The card has expired</string>
+    <string name="error_cvv_empty">Enter the CVV</string>
+    <string name="error_cvv_length">Invalid CVV</string>
+    <string name="error_holder_empty">Enter the cardholder name</string>
+    <string name="error_holder_invalid">The name may contain Latin letters only</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Scan card</string>
+    <string name="scanner_hint">Point the camera at the card number</string>
+    <string name="scanner_permission_title">Camera access required</string>
+    <string name="scanner_permission_subtitle">Allow access to scan the card number</string>
+    <string name="scanner_permission_grant">Allow</string>
+    <string name="scanner_permission_settings">Open settings</string>
+    <string name="scanner_enter_manually">Enter manually</string>
+    <string name="scanner_camera_error">Could not start the camera</string>
+
+    <!-- Payment -->
+    <string name="payment_title">Payment</string>
+    <string name="payment_in_store">In-store payment</string>
+    <string name="payment_amount">Amount</string>
+    <string name="payment_submit">Pay</string>
+    <string name="payment_change_amount">Change amount</string>
+    <string name="payment_processing">Processing…</string>
+    <string name="payment_processing_subtitle">Please do not close the app</string>
+    <string name="payment_success_title">Payment successful!</string>
+    <string name="payment_success_subtitle">Paid with card</string>
+    <string name="payment_done">Done</string>
+    <string name="payment_view_receipt">View receipt</string>
+    <string name="payment_error_title">Payment failed</string>
+    <string name="payment_retry">Try again</string>
+    <string name="payment_error_declined">The bank declined the transaction</string>
+    <string name="payment_error_limit">Card limit exceeded</string>
+    <string name="payment_error_blocked">The card is blocked</string>
+    <string name="payment_error_network">No connection to the server</string>
+    <string name="payment_error_invalid_amount">Enter a valid amount</string>
+    <string name="payment_error_card_not_found">Card not found</string>
+    <string name="payment_error_unsupported_card">This card is not supported</string>
+    <string name="payment_error_unknown">Something went wrong</string>
+    <string name="payment_biometric_title">Confirm the payment</string>
+    <string name="payment_biometric_subtitle">%1$s</string>
+    <string name="payment_select_card">Choose another card</string>
+    <string name="payment_amount_placeholder">0</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_empty_title">No transactions yet</string>
+    <string name="history_empty_subtitle">All your payments and transfers will appear here.</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+
+    <!-- Transaction details -->
+    <string name="transaction_title">Transaction details</string>
+    <string name="transaction_status">Status</string>
+    <string name="transaction_status_success">Successful</string>
+    <string name="transaction_status_pending">Pending</string>
+    <string name="transaction_status_failed">Declined</string>
+    <string name="transaction_status_refunded">Refunded</string>
+    <string name="transaction_card">Card</string>
+    <string name="transaction_date">Date</string>
+    <string name="transaction_merchant">Merchant</string>
+    <string name="transaction_id">Transaction ID</string>
+    <string name="transaction_auth_code">Authorisation code</string>
+    <string name="transaction_description">Description</string>
+    <string name="transaction_download_receipt">Download receipt</string>
+    <string name="transaction_receipt_ready">Receipt is ready</string>
+    <string name="transaction_receipt_failed">Could not create the receipt</string>
+    <string name="transaction_share_receipt">Share receipt</string>
+    <string name="transaction_not_found">Transaction not found</string>
+
+    <!-- Categories -->
+    <string name="category_shopping">Shopping</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_food">Food and cafes</string>
+    <string name="category_transfer">Transfers</string>
+    <string name="category_subscription">Subscriptions</string>
+    <string name="category_other">Other</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_biometric">Biometric sign-in</string>
+    <string name="settings_biometric_subtitle">Protect the app with your fingerprint or Face ID</string>
+    <string name="settings_biometric_unavailable">Biometrics are not available on this device</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_subtitle">Notify me about card transactions</string>
+    <string name="settings_cards">Cards</string>
+    <string name="settings_cards_subtitle">Manage your cards</string>
+    <string name="settings_help">Help</string>
+    <string name="settings_help_subtitle">FAQ and support</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_subtitle">Version %1$s</string>
+    <string name="settings_logout">Log out</string>
+    <string name="settings_logout_confirm_title">Log out of the app?</string>
+    <string name="settings_logout_confirm_message">You will return to the welcome screen. Card data stays on this device.</string>
+    <string name="settings_help_message">If you have questions about transactions or cards, please contact your bank support. This demo app does not process real payments.</string>
+    <string name="settings_about_message">CardPay is a demo app for card payments and card management. Card data is encrypted and stored on the device only.</string>
+
+    <!-- Card details -->
+    <string name="card_details_title">Card</string>
+    <string name="card_details_block_title">Temporarily block the card</string>
+    <string name="card_details_block_description">The card will be suspended for new transactions. You can unblock it at any time.</string>
+    <string name="card_details_block_button">Block card</string>
+    <string name="card_details_unblock_button">Unblock card</string>
+    <string name="card_details_delete">Delete card</string>
+    <string name="card_details_delete_confirm_title">Delete the card?</string>
+    <string name="card_details_delete_confirm_message">The card will be removed from this device. Transaction history will be kept.</string>
+    <string name="card_details_make_default">Make default</string>
+    <string name="card_details_default">Default card</string>
+    <string name="card_details_blocked_banner">The card is blocked</string>
+    <string name="card_details_not_found">Card not found</string>
+
+    <string name="nav_cards">Cards</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_ok">OK</string>
+    <string name="common_back">Back</string>
+    <string name="common_close">Close</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_error">Error</string>
+    <string name="common_loading">Loading…</string>
+    <string name="common_more">More</string>
+
+    <!-- Biometrics -->
+    <string name="biometric_lock_title">Unlock CardPay</string>
+    <string name="biometric_lock_subtitle">Use biometrics or your device PIN</string>
+    <string name="biometric_unlock">Unlock</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_transactions">Card transactions</string>
+    <string name="notification_payment_success">Payment successful</string>
+    <string name="notification_payment_text">%1$s — %2$s</string>
+
+    <!-- Widget -->
+    <string name="widget_quick_pay">Quick pay</string>
+    <string name="widget_description">Quick card payment widget</string>
+    <string name="widget_no_card">Add a card</string>
+
+    <!-- Card brands -->
+    <string name="brand_visa">Visa</string>
+    <string name="brand_mastercard">Mastercard</string>
+    <string name="brand_mir">Mir</string>
+    <string name="brand_unionpay">UnionPay</string>
+    <string name="brand_maestro">Maestro</string>
+    <string name="brand_amex">American Express</string>
+    <string name="brand_jcb">JCB</string>
+    <string name="brand_unknown">Card</string>
+
+    <!-- Receipt (PDF) -->
+    <string name="receipt_title">Payment receipt</string>
+    <string name="receipt_merchant">Merchant</string>
+    <string name="receipt_amount">Amount</string>
+    <string name="receipt_status">Status</string>
+    <string name="receipt_date">Date and time</string>
+    <string name="receipt_card">Card</string>
+    <string name="receipt_id">Transaction number</string>
+    <string name="receipt_auth_code">Authorisation code</string>
+    <string name="receipt_footer">Generated by CardPay</string>
+</resources>

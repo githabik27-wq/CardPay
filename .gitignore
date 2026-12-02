@@ -1,0 +1,27 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+build/
+out/
+
+# Gradle
+.gradle/
+local.properties
+gradle-app.setting
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Keystore / secrets
+*.jks
+*.keystore
+google-services.json
+signing.properties
+
+# Logs
+*.log
+captures/

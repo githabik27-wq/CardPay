@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Палитра тёмной темы (см. UI Kit в референсе) -->
+    <color name="background">#0B0F1A</color>
+    <color name="surface">#141A26</color>
+    <color name="surface_elevated">#1C2434</color>
+    <color name="outline">#2A3447</color>
+
+    <color name="primary_blue">#2F6BFF</color>
+    <color name="success_green">#22C55E</color>
+    <color name="error_red">#FF453A</color>
+    <color name="gold">#F5B942</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E96A8</color>
+
+    <!-- Виджет -->
+    <color name="widget_background">#141A26</color>
+</resources>
